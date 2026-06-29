@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=initial-scale, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> array task</h1>
+
+    <Script>
+
+        // 1. Create an Array named fruits containing 'Apple', 'Banana', and 'Mango'.
+        // Print the Array
+
+        let fruits = ["Apple", "Banana", "Mango"];
+        console.log("1.", fruits);
+
+
+        // 2. Create an Array of 5 numbers and print the first element.
+
+        let numbers = [10, 20, 30, 40, 50];
+        console.log("2.", numbers[0]);
+
+
+        // 3. Given colors = ['Red', 'Blue', 'Green', 'Yellow'],
+        // Print the last element of the Array.
+
+        let colors = ["Red", "Blue", "Green", "Yellow"];
+        console.log("3.", colors[colors.length - 1]);
+
+
+        // 4. Find the length of the Array.
+
+        let students = ["Sumit", "Rahul", "Amit", "Priya"];
+        console.log("4.", students.length);
+
+
+        // 5. Add 'Orange' to the end of the Array.
+
+        let fruits1 = ["Apple", "Banana"];
+        fruits1.push("Orange");
+        console.log("5.", fruits1);
+
+
+        // 6. Insert 'Orange' at index 1 in the Array.
+
+        let fruits2 = ["Apple", "Banana", "Mango"];
+        fruits2.splice(1, 0, "Orange");
+        console.log("6.", fruits2);
+
+
+        // 7. Remove 'Banana' from the Array.
+
+        let fruits3 = ["Apple", "Banana", "Mango"];
+        fruits3.splice(1, 1);
+        console.log("7.", fruits3);
+
+
+        // 8. Update 'Banana' to 'Orange' in the Array.
+
+        let fruits4 = ["Apple", "Banana", "Mango"];
+        fruits4[1] = "Orange";
+        console.log("8.", fruits4);
+
+
+        // 9. Print all elements of the Array using a for loop.
+
+        let fruits5 = ["Apple", "Banana", "Mango"];
+
+        console.log("9.");
+        for (let i = 0; i < fruits5.length; i++) {
+            console.log(fruits5[i]);
+        }
+
+
+        // 10. Sort the Array in ascending order.
+
+        let numbers1 = [50, 10, 30, 20, 40];
+        numbers1.sort((a, b) => a - b);
+        console.log("10.", numbers1);
+
+
+        // 11. Bonus: Count how many times 10 appears in the Array.
+
+        let numbers2 = [10, 20, 10, 30, 10, 40];
+        let count = 0;
+
+        for (let i = 0; i < numbers2.length; i++) {
+            if (numbers2[i] === 10) {
+                count++;
+            }
+        }
+
+        console.log("11. 10 appears", count, "times");
+    </Script>
+
+
+</body>
+
+</html>
